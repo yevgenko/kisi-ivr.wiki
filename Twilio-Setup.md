@@ -1,4 +1,4 @@
-In order to interact with IVR system we'll need a phone number connected to the application. Here is brief instruction describing how to setup with Twilio.
+In order to respond to the incoming calls the application needs a phone number and we can get one easily from Twilio. Here is brief instructions.
 
 ## Requirements
 
